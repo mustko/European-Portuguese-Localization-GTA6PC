@@ -17,14 +17,6 @@ Para desinstalar, remove os três ficheiros.
 O que fiz:
 Apenas usei como modelo o mod de localização búlgara e converti os textos de outra pasta, destinada a uma PS5 com jailbreak, que encontrei no Reddit. Usei o Claude.
 
-Créditos:
-
-Tradução portuguesa para PS5 com jailbreak: https://www.reddit.com/r/PiratariaTuga/comments/1yusdej/gta_vi_em_portugu%C3%AAs_de_portugal_ptpt_na_ps5_com/
-
-Mod búlgaro usado como modelo: https://www.moddb.com/mods/gta-vi-bulgarian-language-patch/downloads/gta6-adventurersbg-pc-v0-1
-
-
-
 //English
 
 GTA VI - pt-PT translation
