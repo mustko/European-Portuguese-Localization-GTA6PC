@@ -48,10 +48,14 @@ Credits:
 
 2.Bulgariuan mod used as a template: https://www.moddb.com/mods/gta-vi-bulgarian-language-patch/downloads/gta6-adventurersbg-pc-v0-1
 
-Obrigado e divirtam-se.
+Thanks and have fun.
 
 <img width="3840" height="2160" alt="1" src="https://github.com/user-attachments/assets/1383e296-1b63-4766-9b7f-bace2edd6a1f" />
 <img width="3840" height="2160" alt="2" src="https://github.com/user-attachments/assets/1653b3ae-169f-4f9f-af2a-2a41766bad2d" />
 <img width="3840" height="2160" alt="3" src="https://github.com/user-attachments/assets/6ca0c145-ecb4-4fdb-bd86-94ef32d5c1d9" />
 <img width="3840" height="2160" alt="4" src="https://github.com/user-attachments/assets/0fbcdc58-0b8c-4898-9561-e27b9d585c79" />
 
+Virustotal links:
+https://www.virustotal.com/gui/file/d1cdcbc8793427e4dea1171237da9bd2ae0bf1ccb1a3a410710cc71c516dbe53
+https://www.virustotal.com/gui/file/42135a5175e5424904ba0ef050e76dbb5565eba0255faef021cbe8fdd8a1bb32
+https://www.virustotal.com/gui/file/17bdea75cdc6799a923c6201bd7f120b1bcdab58853eb9255e9be391e618fc66
